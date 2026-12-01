@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 1fe4137ce7e7c0a45b9fefc6c281a086
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5467092982664208863
+    second: 16-Bit Boy Character Sprite Sheet_0
+  - first:
+      213: 8755548659508288006
+    second: 16-Bit Boy Character Sprite Sheet_1
+  - first:
+      213: -2707639523110705099
+    second: 16-Bit Boy Character Sprite Sheet_2
+  - first:
+      213: -764298615881843465
+    second: 16-Bit Boy Character Sprite Sheet_3
+  - first:
+      213: 5960971303802895012
+    second: 16-Bit Boy Character Sprite Sheet_4
+  - first:
+      213: 8767238671806519988
+    second: 16-Bit Boy Character Sprite Sheet_5
+  - first:
+      213: 6011213103560713978
+    second: 16-Bit Boy Character Sprite Sheet_6
+  - first:
+      213: 3796228117469107734
+    second: 16-Bit Boy Character Sprite Sheet_7
+  - first:
+      213: 2880668064586239294
+    second: 16-Bit Boy Character Sprite Sheet_8
+  - first:
+      213: 7650260273476282134
+    second: 16-Bit Boy Character Sprite Sheet_9
+  - first:
+      213: -3306999287141463994
+    second: 16-Bit Boy Character Sprite Sheet_10
+  - first:
+      213: 11929836885136420
+    second: 16-Bit Boy Character Sprite Sheet_11
+  - first:
+      213: -2429132274256057142
+    second: 16-Bit Boy Character Sprite Sheet_12
+  - first:
+      213: 4522189568500463549
+    second: 16-Bit Boy Character Sprite Sheet_13
+  - first:
+      213: -8841566876706228729
+    second: 16-Bit Boy Character Sprite Sheet_14
+  - first:
+      213: -1065492843119007722
+    second: 16-Bit Boy Character Sprite Sheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 16-Bit Boy Character Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1177
+        width: 232
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd12bb11a140fdb40800000000000000
+      internalID: 5467092982664208863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16-Bit Boy Character Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 1140
+        width: 214
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a93afed15f18970800000000000000
+      internalID: 8755548659508288006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16-Bit Boy Character Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 1134
+        width: 245
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538ad2d03388c6ad0800000000000000
+      internalID: -2707639523110705099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16-Bit Boy Character Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 1178
+        width: 216
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc3a02557aa465f0800000000000000
+      internalID: -764298615881843465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16-Bit Boy Character Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 793
+        width: 232
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aaf77771df99b250800000000000000
+      internalID: 5960971303802895012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16-Bit Boy Character Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 744
+        width: 216
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba58160f1d7ba970800000000000000
+      internalID: 8767238671806519988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16-Bit Boy Character Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 793
+        width: 233
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6e8ea087e1c6350800000000000000
+      internalID: 6011213103560713978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16-Bit Boy Character Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 791
+        width: 216
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616981c0c59eea430800000000000000
+      internalID: 3796228117469107734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16-Bit Boy Character Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 362
+        width: 200
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d8971a7503af720800000000000000
+      internalID: 2880668064586239294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16-Bit Boy Character Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 424
+        width: 200
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61726d79f2f2b2a60800000000000000
+      internalID: 7650260273476282134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16-Bit Boy Character Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 423
+        width: 199
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64886796bad2b12d0800000000000000
+      internalID: -3306999287141463994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16-Bit Boy Character Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 423
+        width: 200
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42454c99f126a2000800000000000000
+      internalID: 11929836885136420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16-Bit Boy Character Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 42
+        width: 200
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acce780111df94ed0800000000000000
+      internalID: -2429132274256057142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16-Bit Boy Character Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 42
+        width: 201
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db77275f37b02ce30800000000000000
+      internalID: 4522189568500463549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16-Bit Boy Character Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 42
+        width: 200
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706b01035c17c4580800000000000000
+      internalID: -8841566876706228729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16-Bit Boy Character Sprite Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 42
+        width: 200
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618ab2787eb9631f0800000000000000
+      internalID: -1065492843119007722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      16-Bit Boy Character Sprite Sheet_0: 5467092982664208863
+      16-Bit Boy Character Sprite Sheet_1: 8755548659508288006
+      16-Bit Boy Character Sprite Sheet_10: -3306999287141463994
+      16-Bit Boy Character Sprite Sheet_11: 11929836885136420
+      16-Bit Boy Character Sprite Sheet_12: -2429132274256057142
+      16-Bit Boy Character Sprite Sheet_13: 4522189568500463549
+      16-Bit Boy Character Sprite Sheet_14: -8841566876706228729
+      16-Bit Boy Character Sprite Sheet_15: -1065492843119007722
+      16-Bit Boy Character Sprite Sheet_2: -2707639523110705099
+      16-Bit Boy Character Sprite Sheet_3: -764298615881843465
+      16-Bit Boy Character Sprite Sheet_4: 5960971303802895012
+      16-Bit Boy Character Sprite Sheet_5: 8767238671806519988
+      16-Bit Boy Character Sprite Sheet_6: 6011213103560713978
+      16-Bit Boy Character Sprite Sheet_7: 3796228117469107734
+      16-Bit Boy Character Sprite Sheet_8: 2880668064586239294
+      16-Bit Boy Character Sprite Sheet_9: 7650260273476282134
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
